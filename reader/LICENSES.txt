@@ -1,0 +1,3 @@
+enc.bin, dec.bin: Moonshine tiny English speech model, from the npm package @moonshine-ai/moonshine-js 0.1.29, MIT License, Copyright (c) 2025 Useful Sensors, Inc.
+ort.js, ort.mjs, ort.wasm: onnxruntime-web 1.22.0, MIT License, Copyright (c) Microsoft Corporation.
+words.txt: word pieces from llama-tokenizer-js 1.2.2, MIT License.
